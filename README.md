@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iit-bhubaneswar-resume-template?ref=github)
 
-![IIT Bhubaneswar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25962-5bd9-7626-801e-084b60ab05ac/1796801381799.webp)
+![IIT Bhubaneswar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25962-5bd9-7626-801e-084b60ab05ac/1796801381799.webp)
 
 [Download the sample PDF](iit-bhubaneswar-resume-template.pdf)
 
